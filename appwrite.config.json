@@ -1,0 +1,29 @@
+{
+  "projectId": "6b1f2197001a1caa13de",
+  "endpoint": "https://fra.cloud.appwrite.io/v1",
+  "functions": [
+    {
+      "$id": "stride-api",
+      "name": "Stride API",
+      "runtime": "node-22",
+      "path": "functions/appwrite-api",
+      "entrypoint": "src/main.js",
+      "commands": "npm install",
+      "execute": [
+        "any"
+      ],
+      "events": [],
+      "schedule": "",
+      "interval": 0,
+      "timeout": 60,
+      "enabled": true,
+      "logging": true,
+      "ignore": [
+        "node_modules",
+        ".git"
+      ],
+      "scopes": [],
+      "vars": []
+    }
+  ]
+}

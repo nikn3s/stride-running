@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Stride alpha privacy notice">
+  <title>Stride Alpha Privacy Notice</title>
+  <style>
+    body { max-width: 760px; margin: 3rem auto; padding: 0 1.25rem; color: #092f27; font: 16px/1.6 system-ui, sans-serif; }
+    h1, h2 { line-height: 1.2; }
+    .notice { padding: 1rem; border-radius: 12px; background: #e9f4ef; }
+  </style>
+</head>
+<body>
+  <h1>Stride alpha privacy notice</h1>
+  <p class="notice"><strong>Alpha draft:</strong> Before customer release, replace this notice with the operator’s legal name, contact details, retention schedule, and jurisdiction-specific disclosures. This page is not legal advice.</p>
+  <p>Stride is a running companion. This alpha uses Appwrite for account authentication and storage, OpenAI to generate assistant responses, and Strava only when you choose to connect it.</p>
+  <h2>Information stored by Stride</h2>
+  <p>Stride stores your account-associated training plan, activity details, recovery check-ins, preferences, and saved assistant conversations in private Appwrite storage. Activity details can include route points from a file you import. The original activity file is processed on your device; the imported run details are saved to your Stride account. Account credentials are managed by Appwrite Auth and are not stored in the app’s profile data. Strava access and refresh tokens are encrypted by Stride’s server and are not exposed to the browser app.</p>
+  <h2>Health data</h2>
+  <p>If you connect Apple Health or Android Health Connect, Stride asks for read access to workouts and sleep. Health data is read only after you grant operating-system permission and is used to show your activity and recovery information. Health-store imports are saved to your Stride account. Disconnecting removes imported health-store workouts and sleep values from Stride; it does not delete data from the health store. Zepp data is available only if you separately configure Zepp to sync it to Apple Health or Health Connect.</p>
+  <h2>Third-party processing</h2>
+  <p>Assistant messages and recent messages from the same chat are sent to OpenAI to generate a response. Stride does not automatically send your plan, nutrition, or recovery records with an assistant request. Ghost Mode is not saved by Stride, but its messages are still sent to OpenAI. OpenAI’s processing is subject to its own terms and retention settings.</p>
+  <p>When you connect Strava, Stride imports your activities only when you request a sync. You can disconnect from Stride; if Strava cannot confirm revocation, use Strava’s connected-app settings to revoke access.</p>
+  <h2>Retention and account deletion</h2>
+  <p>Stride retains account data while your account remains active. You can delete your account in Account settings. Deletion removes the account and its Stride-stored application data. Provider access may need separate revocation if the provider cannot confirm revocation during deletion.</p>
+  <h2>Contact</h2>
+  <p>Replace this paragraph with the alpha operator’s privacy contact before public release.</p>
+</body>
+</html>
